@@ -1,0 +1,7 @@
+{
+  "server_url": "https://api.appi.top/flows/trigger/",
+  "hook": {
+    "info": "38134c39-2ee9-4b0a-b048-a6cb9f69654f",
+    "create_payment": "b4559e71-114e-47bb-ae8f-cc18c2e63ea0"
+  }
+}
