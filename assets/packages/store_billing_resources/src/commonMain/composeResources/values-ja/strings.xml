@@ -1,0 +1,15 @@
+<resources>
+    <string name="premium_title">Premium を購入</string>
+    <string name="premium_name">Premium</string>
+    <string name="premium_no_ads">広告なし</string>
+    <string name="premium_description">お支払いの前にアカウントを選択してください。</string>
+    <string name="premium_account">アカウント</string>
+    <string name="premium_buy">購入する</string>
+    <string name="premium_preparing_payment">お支払いを準備しています…</string>
+    <string name="premium_checking_purchase">購入を確認しています…</string>
+    <string name="premium_success">Premium は有効です</string>
+    <string name="premium_navigate_back">戻る</string>
+    <string name="premium_account_error">Google アカウントのメールアドレスを取得できませんでした。もう一度アカウントを選択してください。</string>
+    <string name="premium_network_error">インターネット接続を確認してください</string>
+    <string name="premium_server_error">サーバーがリクエストを拒否しました。しばらくしてからもう一度お試しください。</string>
+</resources>

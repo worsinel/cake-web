@@ -1,0 +1,15 @@
+<resources>
+    <string name="premium_title">Comprar Premium</string>
+    <string name="premium_name">Premium</string>
+    <string name="premium_no_ads">Sin anuncios</string>
+    <string name="premium_description">Elige una cuenta antes de pagar.</string>
+    <string name="premium_account">Cuenta</string>
+    <string name="premium_buy">Comprar</string>
+    <string name="premium_preparing_payment">Preparando el pago…</string>
+    <string name="premium_checking_purchase">Comprobando la compra…</string>
+    <string name="premium_success">Premium está activo</string>
+    <string name="premium_navigate_back">Atrás</string>
+    <string name="premium_account_error">No se pudo obtener el correo electrónico de tu cuenta de Google. Vuelve a elegir una cuenta.</string>
+    <string name="premium_network_error">Comprueba tu conexión a Internet</string>
+    <string name="premium_server_error">El servidor rechazó la solicitud. Inténtalo más tarde.</string>
+</resources>

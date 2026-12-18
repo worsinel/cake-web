@@ -1,0 +1,20 @@
+<resources>
+    <string name="premium_title">Покупка Премиум</string>
+    <string name="premium_name">Премиум</string>
+    <string name="premium_no_ads">Без рекламы</string>
+    <string name="premium_description">Перед оплатой нужно выбрать аккаунт.</string>
+    <string name="premium_account">Аккаунт</string>
+    <string name="premium_buy">Купить</string>
+    <string name="premium_preparing_payment">Готовим платёж…</string>
+    <string name="premium_checking_purchase">Проверяем покупку…</string>
+    <string name="premium_success">Премиум активен</string>
+    <string name="premium_navigate_back">Назад</string>
+    <string name="premium_account_error">Не удалось получить email. Попробуйте снова выбрать аккаунт Google.</string>
+    <string name="premium_network_error">Проверьте подключение к интернету</string>
+    <string name="premium_server_error">Сервер отклонил запрос. Попробуйте позже.</string>
+    <string name="premium_pending">Если премиум не активируется после оплаты, нажмите «Купить» ещё раз для проверки.</string>
+    <string name="premium_email">Почта для оплаты</string>
+    <string name="premium_email_hint">Укажите ту же почту, чтобы восстановить премиум на другом устройстве.</string>
+    <string name="premium_email_invalid">Введите корректный адрес почты</string>
+    <string name="premium_continue">Продолжить</string>
+</resources>

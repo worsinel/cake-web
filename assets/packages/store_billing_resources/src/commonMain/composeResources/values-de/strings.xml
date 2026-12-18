@@ -1,0 +1,15 @@
+<resources>
+    <string name="premium_title">Premium kaufen</string>
+    <string name="premium_name">Premium</string>
+    <string name="premium_no_ads">Keine Werbung</string>
+    <string name="premium_description">Wählen Sie vor der Zahlung ein Konto aus.</string>
+    <string name="premium_account">Konto</string>
+    <string name="premium_buy">Kaufen</string>
+    <string name="premium_preparing_payment">Zahlung wird vorbereitet …</string>
+    <string name="premium_checking_purchase">Kauf wird geprüft …</string>
+    <string name="premium_success">Premium ist aktiv</string>
+    <string name="premium_navigate_back">Zurück</string>
+    <string name="premium_account_error">Die E-Mail-Adresse Ihres Google-Kontos konnte nicht abgerufen werden. Wählen Sie erneut ein Konto aus.</string>
+    <string name="premium_network_error">Überprüfen Sie Ihre Internetverbindung</string>
+    <string name="premium_server_error">Der Server hat die Anfrage abgelehnt. Versuchen Sie es später erneut.</string>
+</resources>

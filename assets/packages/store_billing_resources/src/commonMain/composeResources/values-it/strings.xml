@@ -1,0 +1,15 @@
+<resources>
+    <string name="premium_title">Acquista Premium</string>
+    <string name="premium_name">Premium</string>
+    <string name="premium_no_ads">Senza pubblicità</string>
+    <string name="premium_description">Scegli un account prima di pagare.</string>
+    <string name="premium_account">Account</string>
+    <string name="premium_buy">Acquista</string>
+    <string name="premium_preparing_payment">Preparazione del pagamento…</string>
+    <string name="premium_checking_purchase">Verifica dell’acquisto…</string>
+    <string name="premium_success">Premium è attivo</string>
+    <string name="premium_navigate_back">Indietro</string>
+    <string name="premium_account_error">Impossibile recuperare l’indirizzo email del tuo Account Google. Prova a selezionare di nuovo un account.</string>
+    <string name="premium_network_error">Controlla la tua connessione a Internet</string>
+    <string name="premium_server_error">Il server ha rifiutato la richiesta. Riprova più tardi.</string>
+</resources>

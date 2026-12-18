@@ -1,0 +1,20 @@
+<resources>
+    <string name="premium_title">Buy Premium</string>
+    <string name="premium_name">Premium</string>
+    <string name="premium_no_ads">No ads</string>
+    <string name="premium_description">Choose an account before paying.</string>
+    <string name="premium_account">Account</string>
+    <string name="premium_buy">Buy</string>
+    <string name="premium_preparing_payment">Preparing payment…</string>
+    <string name="premium_checking_purchase">Checking your purchase…</string>
+    <string name="premium_success">Premium is active</string>
+    <string name="premium_navigate_back">Back</string>
+    <string name="premium_account_error">Couldn’t get a Google email. Try choosing an account again.</string>
+    <string name="premium_network_error">Check your internet connection</string>
+    <string name="premium_server_error">The server rejected the request. Try again later.</string>
+    <string name="premium_pending">If Premium doesn’t activate after payment, tap Buy again to check.</string>
+    <string name="premium_email">Payment email</string>
+    <string name="premium_email_hint">Use the same email to restore Premium on another device.</string>
+    <string name="premium_email_invalid">Enter a valid email address</string>
+    <string name="premium_continue">Continue</string>
+</resources>
